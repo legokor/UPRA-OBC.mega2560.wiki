@@ -1,12 +1,12 @@
 # Provide System Time (HW timer)
 
-### GPS Module Handling
+# GPS Module Handling
 
-### Read NMEA messages via UART
+## Read NMEA messages via UART
 
-### Configure GPS module via UART
+## Configure GPS module via UART
 
-### Parse NMEA messages (time, lat, long, altitude, GPS fix)
+## Parse NMEA messages (time, lat, long, altitude, GPS fix)
 
 # Measure PCB temperature
 
@@ -16,68 +16,68 @@
 
 # UPRA BUS
 
-### MICL - CAN based bus for control
+## MICL - CAN based bus for control
 
-#### Configure CAN controller (SPI)
+### Configure CAN controller (SPI)
 
-#### Build MICL messages
+### Build MICL messages
 
-#### Parse MICL messages
+### Parse MICL messages
 
-### SICL - UART based bus for large data and legacy
+## SICL - UART based bus for large data and legacy
 
-#### Build SICL messages
+### Build SICL messages
 
-#### Parse SICL messages
+### Parse SICL messages
 
 # Diagnostics - UART
 
-### Send diagnostic messages
+## Send diagnostic messages
 
-### Parse special control commands
+## Parse special control commands
 
-### Diagnostics Mode
+## Diagnostics Mode
 
 # SD Card handling
 
-### Configure SD Card (SPI)
+## Configure SD Card (SPI)
 
-### FAT file system
+## FAT file system
 
-### Data log creation
+## Data log creation
 
-### Store and read system configuration
+## Store and read system configuration
 
-### SD Card management via Diagnostics
+## SD Card management via Diagnostics
 
-#### Download logs
+### Download logs
 
-#### Save Configuration
+### Save Configuration
 
-#### Clear/Format SD Card
+### Clear/Format SD Card
 
 # Collect Housekeeping Data
 
-### Parse HK messages on UPRA BUS
+## Parse HK messages on UPRA BUS
 
-### Store HK data on SD Card
+## Store HK data on SD Card
 
 # TCTM Messages
 
-### Identify TC messages from COM
+## Identify TC messages from COM
 
-### Reroute TC messages to subsystems
+## Reroute TC messages to subsystems
 
-### Build TM messages to COM
+## Build TM messages to COM
 
 # Operation
 
-### INIT MODE
+## INIT MODE
 
-### NORMAL MODE
+## NORMAL MODE
 
-### BEACON MODE
+## BEACON MODE
 
-### SAFE MODE
+## SAFE MODE
 
-### DIAGNOSTIC MODE
+## DIAGNOSTIC MODE
