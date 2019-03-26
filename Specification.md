@@ -42,3 +42,7 @@
    1. BEACON MODE
    1. SAFE MODE
    1. DIAGNOSTIC MODE
+
+***
+
+[Detailed Specification](https://github.com/legokor/UPRA-OBC.mega2560/wiki/Detailed-Specification)
